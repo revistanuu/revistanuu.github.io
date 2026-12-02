@@ -148,3 +148,33 @@ figcaption .cred{display:block;margin-top:.25rem;font:500 .68rem/1.4 var(--sans)
 .princ dd{margin:0 0 1.8rem;max-width:38rem;font-weight:300;line-height:1.75;color:#3a3a38}
 .princ dd:last-child{margin-bottom:0}
 @media(min-width:861px){.princ section{grid-template-columns:14rem minmax(0,1fr);gap:3rem}.princ h2{position:sticky;top:6rem;align-self:start}}
+
+/* Rodapé com logotipos */
+.assin{display:flex;align-items:flex-end;flex-wrap:wrap;gap:clamp(2rem,7vw,5rem)}
+.assin img{display:block;width:auto}
+.lg-inc{height:clamp(5.5rem,13vw,8rem)}
+.lg-nuu img{height:clamp(3.4rem,8.5vw,5.4rem)}
+.fg{margin-top:clamp(2.5rem,6vw,4rem);padding-top:2rem;border-top:1px solid #2c2c2a}
+.fg + .fim{margin-top:2.5rem;padding-top:0;border-top:0}
+
+/* Carrossel do teste e playlists */
+.corpo .carrossel{margin:3rem 0}
+.faixa{display:flex;gap:1rem;margin:0;padding:0;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.faixa::-webkit-scrollbar{display:none}
+.faixa li{flex:0 0 clamp(14rem,32%,17.5rem);scroll-snap-align:start}
+.corpo .faixa img{aspect-ratio:4/5;object-fit:cover}
+.ctrl{display:none;justify-content:space-between;align-items:center;margin-top:1rem}
+.js .ctrl{display:flex}
+.ctrl button{background:none;border:0;border-bottom:1px solid var(--ink);padding:.4rem 0;font:500 .78rem var(--sans);letter-spacing:.06em;color:var(--ink);cursor:pointer}
+.ctrl button:disabled{opacity:.3;border-color:transparent;cursor:default}
+figcaption .lin{display:block}
+@media(min-width:1000px){.corpo .carrossel{margin-left:-6rem;margin-right:-6rem}}
+.playlists{list-style:none;margin:0 0 1.6rem;padding:0;border-top:1px solid var(--ink)}
+.playlists a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line);font:500 .95rem var(--sans)}
+.playlists .ler{font:italic 400 .95rem var(--serif);color:var(--mute);transition:color .3s}
+.playlists a:hover .ler{color:var(--accent)}
+
+/* Reportagens com várias partes */
+.corpo h2.secao{margin-top:4.5rem;padding-top:1.4rem;border-top:1px solid var(--ink)}
+.corpo .por{margin:-.4rem 0 1.6rem}
+.corpo .rotulo{margin:2.4rem 0 .8rem;font-weight:500}
