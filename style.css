@@ -182,3 +182,6 @@ figcaption .lin{display:block}
 /* Rodapé: integrantes em uma única linha */
 .fg{grid-template-columns:1fr;gap:1.5rem}
 .integrantes{white-space:nowrap;font-size:clamp(.5rem,2.45vw,1rem)}
+
+/* Assinatura longa nos cartões do índice */
+.card .rod .mic{max-width:78%;line-height:1.5}
